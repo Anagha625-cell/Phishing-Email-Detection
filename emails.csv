@@ -1,0 +1,42 @@
+text,label
+"Your account has been suspended. Click here to verify immediately.",phishing
+"Congratulations! You won a free iPhone. Claim now.",phishing
+"Update your banking password using this link.",phishing
+"Urgent: Verify your PayPal account now.",phishing
+"Click here to reset your password immediately.",phishing
+"Your account will be locked unless you confirm your identity.",phishing
+"Claim your lottery prize by clicking this link.",phishing
+"Security alert: unusual login detected. Verify now.",phishing
+"Update your payment information immediately.",phishing
+"Your bank account has been restricted. Login now.",phishing
+"Click to receive your cashback reward.",phishing
+"Your tax refund is waiting. Claim it now.",phishing
+"Verify your account to avoid suspension.",phishing
+"Free gift card available. Redeem today.",phishing
+"Your package delivery failed. Update address here.",phishing
+"Confirm your login credentials immediately.",phishing
+"Limited time offer. Click here to win.",phishing
+"Your Netflix account requires verification.",phishing
+"Unauthorized activity detected. Reset password now.",phishing
+"Update your account details to continue service.",phishing
+
+"Meeting scheduled for tomorrow at 10 AM.",safe
+"Please find the attached project report.",safe
+"Happy birthday! Have a wonderful day.",safe
+"Team meeting has been moved to Friday.",safe
+"Your Amazon order has been shipped.",safe
+"Project review meeting starts at 2 PM.",safe
+"Thank you for attending the workshop.",safe
+"The assignment deadline is next Monday.",safe
+"Lunch meeting has been confirmed.",safe
+"Please review the attached document.",safe
+"Monthly performance report is ready.",safe
+"Training session starts at 9 AM.",safe
+"Your interview has been scheduled.",safe
+"Conference registration has been confirmed.",safe
+"Welcome to the company onboarding program.",safe
+"Please update the project status sheet.",safe
+"The software update has been completed successfully.",safe
+"Thank you for your purchase.",safe
+"Your order has been delivered.",safe
+"Meeting notes have been shared with the team.",safe
